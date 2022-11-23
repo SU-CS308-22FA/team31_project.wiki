@@ -17,9 +17,9 @@
 **User Story 5 (Berkant):** As a user I want to search for a card more easily without looking for it.
 ![WhatsApp Image 2022-11-23 at 15 42 57](https://user-images.githubusercontent.com/69505958/203550000-bdddfcd6-f552-48be-80f0-d2a1101670f2.jpeg)
 
-**User Story 6 (Umut):** As a user, I would like to see card information by clicking the item from the store.
+**User Story 6 (Umut):** As a user, I would like to see card information by clicking the item from the store. && **User Story 7 (Umut):** As a user, I would like to send cards and their information to non-user people.
+![WhatsApp Image 2022-11-23 at 16 26 35](https://user-images.githubusercontent.com/69505958/203558650-3f232e91-7e22-4537-83f2-48590933e450.jpeg)
 
-**User Story 7 (Umut):** As a user, I would like to send cards and their information to non-user people.
 
 **User Story 8 (Oğuzhan):** As a user, I would like to share my wishlist with people in case they would be interested in them. 
 
