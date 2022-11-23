@@ -13,6 +13,8 @@
 
 **User Story 4 (Omay & Berkant):** As a user I would like to sort the cards that are on display - in the store.
 
+![WhatsApp Image 2022-11-23 at 15 33 34](https://user-images.githubusercontent.com/69505958/203549058-5a7cfaa2-1f0b-4457-8b41-b0a43b23649b.jpeg)
+
 **User Story 5 (Berkant):** As a user I want to search for a card more easily without looking for it.
 
 **User Story 6 (Umut):** As a user, I would like to see card information by clicking the item from the store.
