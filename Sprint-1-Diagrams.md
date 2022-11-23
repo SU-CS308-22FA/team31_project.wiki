@@ -1,4 +1,5 @@
 **Use Case Diagram:**
+![WhatsApp Image 2022-11-23 at 16 25 36](https://user-images.githubusercontent.com/69505958/203558746-3408043f-37a2-4ea0-b13a-6ff582caabb5.jpeg)
 
 **User Story 1 (Omay):** As a normal user, I would like to show cards I added in my favorites so that people would know of my interests and I would show my support to the players/teams
 
