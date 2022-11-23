@@ -23,4 +23,7 @@
 
 **User Story 8 (Oğuzhan):** As a user, I would like to share my wishlist with people in case they would be interested in them. 
 
+![WhatsApp Image 2022-11-23 at 15 46 38](https://user-images.githubusercontent.com/69505958/203558169-4b8f5b2a-863f-4aaf-bc08-069319adb44a.jpeg)
+
 **User Story 9 (Oğuzhan):** As a user, I would like to share wishlist information with non-user people.
+![WhatsApp Image 2022-11-23 at 15 43 57 (1)](https://user-images.githubusercontent.com/69505958/203558216-302bed8b-be03-4917-81af-96761965bb17.jpeg)
