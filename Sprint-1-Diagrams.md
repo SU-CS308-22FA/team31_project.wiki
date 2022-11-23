@@ -1,0 +1,11 @@
+**Use Case Diagram:**
+
+**User Story 1 (Omay):** As a normal user, I would like to show cards I added in my favorites so that people would know of my interests and I would show my support to the players/teams
+**User Story 2 (Berkant):** As a normal user, I would like to show cards I've added in my wishlist so that people would know of my interests and I would show my support to the players/teams.
+**User Story 3 (Omay):** As a user I want to see the whole cards ever produced and which are available currently. (store page)
+**User Story 4 (Omay & Berkant):** As a user I would like to sort the cards that are on display - in the store.
+**User Story 5 (Berkant):** As a user I want to search for a card more easily without looking for it.
+**User Story 6 (Umut):** As a user, I would like to see card information by clicking the item from the store.
+**User Story 7 (Umut):** As a user, I would like to send cards and their information to non-user people.
+**User Story 8 (Oğuzhan):** As a user, I would like to share my wishlist with people in case they would be interested in them. 
+**User Story 9 (Oğuzhan):** As a user, I would like to share wishlist information with non-user people.
