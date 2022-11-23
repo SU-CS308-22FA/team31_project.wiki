@@ -5,8 +5,7 @@
 ![fav_dig](https://user-images.githubusercontent.com/69505958/203548506-45fe04a9-fc3b-444b-8844-e6caaa8f6fba.png)
 
 **User Story 2 (Berkant):** As a normal user, I would like to show cards I've added in my wishlist so that people would know of my interests and I would show my support to the players/teams.
-
-
+![wish_dig](https://user-images.githubusercontent.com/69505958/203549396-ee78091e-cef4-4ab8-b1f3-1274991c6de4.png)
 
 **User Story 3 (Omay):** As a user I want to see the whole cards ever produced and which are available currently. (store page)
 ![store_dig](https://user-images.githubusercontent.com/69505958/203548723-cfa48bce-01ec-4340-8579-1b5eb6b3a740.png)
